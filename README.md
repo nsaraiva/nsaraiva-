@@ -11,26 +11,26 @@ Backend developer specializing in **.NET/C#**, passionate about **Blockchain/Web
 
 ## 🛠️ Tech Stack & Focus Areas
 
-- **Linguagens:** C#, JavaScript/TypeScript, Rust (estudos).
-- **Backend:** ASP.NET Core, APIs REST, mensageria, integrações.
-- **Cloud & DevOps:** Docker, CI/CD (GitHub Actions/Azure DevOps), observabilidade.
-- **Web3 & Crypto:** Ethereum, smart contracts, conceitos de zk e privacidade.
-- **IoT & Hardware:** Arduino, ESP8266/NodeMCU, sensores (ex.: DHT11).[page:1]
+- **Languages:** C#, JavaScript/TypeScript, Rust (learning).
+- **Backend:** ASP.NET Core, REST APIs, messaging, integrations.
+- **Cloud & DevOps:** Docker, CI/CD (GitHub Actions/Azure DevOps), observability.
+- **Web3 & Crypto:** Ethereum, smart contracts, zero-knowledge and privacy concepts.
+- **IoT & Hardware:** Arduino, ESP8266/NodeMCU, sensors (e.g., DHT11).
 
 ---
 
-## 📈 Como estou usando o GitHub
+## 📈 How I'm Using GitHub
 
-- Mantendo projetos pessoais em .NET, IoT e Web3.
-- Registrando estudos e provas de conceito.
-- Contribuindo com a comunidade quando possível (issues, PRs e exemplos).
+- Maintaining personal projects in .NET, IoT, and Web3.
+- Recording studies and proof-of-concepts.
+- Contributing to the community when possible (issues, PRs, and examples).
 
-Se você curte esses assuntos, sinta-se à vontade para seguir, abrir uma issue ou trocar ideia comigo. 😄
+If you're into these topics, feel free to follow, open an issue, or reach out for a chat. 😄
 
 ---
 
-## 🌍 Onde me encontrar
+## 🌍 Where to Find Me
 
-- 💼 LinkedIn: [linkedin.com/in/nelsonlssaraiva](https://www.linkedin.com/in/nelsonlssaraiva/)[page:1]
-- 🐦 Twitter/X: `@devnelson_` (se estiver ativo).[page:1]
-- ✉️ (opcional) E-mail para contato profissional.
+- 💼 LinkedIn: [linkedin.com/in/nelsonlssaraiva](https://www.linkedin.com/in/nelsonlssaraiva/)
+- 🐦 Twitter/X: `@devnelson_` (if active).
+- ✉️ (optional) Email for professional contact.
