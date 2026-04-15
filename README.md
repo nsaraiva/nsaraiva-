@@ -2,7 +2,7 @@
 
 Backend developer specializing in **.NET/C#**, passionate about **Blockchain/Web3**, and hands-on with **IoT** projects.
 
-- 💼 Currently: Developer at **Mercado Bitcoin (MB)**, building crypto market solutions.
+- 💼 Currently: Developer at a Brazilian exchange, building solutions for crypto market.
 - 🌐 Based in Rio de Janeiro/RJ, Brazil.
 - 🌱 Currently learning: High-performance APIs, zero-knowledge proofs (zk-SNARKs), and distributed systems.
 - 🎲 Hobbies: Board games, amateur astronomy, weekend electronics tinkering.
